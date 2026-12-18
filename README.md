@@ -1,8 +1,6 @@
 # Campaign Performance Monitoring And Budget Automation
 
-An automated marketing analytics solution built with Microsoft Excel to monitor advertising campaign performance, track budget utilisation, identify overspending and underspending, and provide visual insights through performance dashboards.
-
-![Campaign Performance Tracker](screenshots/Performance%20Tracker.png)
+An automated marketing analytics solution built with Google Spreadsheet to monitor advertising campaign performance, track budget utilisation, identify overspending and underspending, and provide visual insights through performance dashboards.
 
 ## Project Overview
 
@@ -53,7 +51,7 @@ The project consists of two major components:
 
 The performance tracker serves as the operational monitoring layer, consolidating campaign expenditure, delivery metrics, and budget information.
 
-![Campaign Performance Tracker](screenshots/Performance%20Tracker.png)
+![Campaign Performance Tracker](Performance%20Tracker.png)
 
 **Key Features**
 
